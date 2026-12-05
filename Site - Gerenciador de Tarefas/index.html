@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organiza+ — Início</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <div class="container-topo">
+      <div class="marca-topo">
+        <svg class="logo-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="64" height="64" rx="16" fill="#0284C7"/>
+          <rect x="13" y="14" width="16" height="36" rx="4" fill="#E0F2FE"/>
+          <rect x="35" y="14" width="16" height="24" rx="4" fill="#38BDF8"/>
+          <path d="M38 46L42 50L50 42" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <h1>Organiza+</h1>
+          <p>Gerenciador de tarefas do dia a dia e da escola</p>
+        </div>
+      </div>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="tarefas.html">Tarefas</a>
+        <a href="calendario.html">Calendário</a>
+        <a href="concluidas.html">Concluídas</a>
+        <a href="sobre.html">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="bloco">
+      <div class="hero-flex">
+        <div class="hero-texto">
+          <h2>Organize suas tarefas em um só lugar</h2>
+          <p>Anote o que você precisa fazer, marque o que ainda não tem certeza e acompanhe tudo no calendário.</p>
+          <a href="tarefas.html" class="botao-azul">Adicionar tarefa</a>
+          <a href="calendario.html" class="botao-azul">Ver calendário</a>
+
+          <div class="progresso-box">
+            <div class="progresso-topo">
+              <span>Progresso</span>
+              <span id="texto-progresso">0%</span>
+            </div>
+            <div class="barra-fundo">
+              <div id="barra-progresso" class="barra-preenchida"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-hero">
+          <img src="banner-organiza.jpeg" alt="Painel Organiza+" class="hero-foto">
+          <img src="estudos.jpeg" alt="Organização de estudos" class="hero-foto">
+        </div>
+      </div>
+    </section>
+
+    <section class="grade-3">
+      <div class="coluna">
+        <h3>Confirmadas</h3>
+        <div class="cartao-resumo cartao-resumo-flex">
+          <div>
+            <span>Para fazer</span>
+            <strong id="qtd-pendentes" class="numero">0</strong>
+          </div>
+          <svg width="52" height="52" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="56" height="56" rx="14" fill="#E0F2FE"/>
+            <circle cx="28" cy="28" r="14" stroke="#0284C7" stroke-width="4"/>
+            <path d="M28 20V28L33 32" stroke="#0369A1" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="coluna">
+        <h3>A confirmar</h3>
+        <div class="cartao-resumo cartao-resumo-flex">
+          <div>
+            <span>Ainda em dúvida</span>
+            <strong id="qtd-incertas" class="numero">0</strong>
+          </div>
+          <svg width="52" height="52" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="56" height="56" rx="14" fill="#E0F2FE"/>
+            <circle cx="28" cy="28" r="14" stroke="#38BDF8" stroke-width="4"/>
+            <path d="M28 21V29" stroke="#0369A1" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="28" cy="35" r="2.2" fill="#0369A1"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="coluna">
+        <h3>Concluídas</h3>
+        <div class="cartao-resumo cartao-resumo-flex">
+          <div>
+            <span>Já feitas</span>
+            <strong id="qtd-concluidas" class="numero">0</strong>
+          </div>
+          <svg width="52" height="52" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="56" height="56" rx="14" fill="#BAE6FD"/>
+            <circle cx="28" cy="28" r="14" fill="#0284C7"/>
+            <path d="M22 28L26 32L35 23" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>2026 — Organiza+ | Sidinei Nascimento de Oliveira, Luis Gustavo e Pietro</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

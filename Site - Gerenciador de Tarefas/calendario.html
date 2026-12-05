@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organiza+ — Calendário</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <div class="container-topo">
+      <div class="marca-topo">
+        <svg class="logo-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="64" height="64" rx="16" fill="#0284C7"/>
+          <rect x="13" y="14" width="16" height="36" rx="4" fill="#E0F2FE"/>
+          <rect x="35" y="14" width="16" height="24" rx="4" fill="#38BDF8"/>
+          <path d="M38 46L42 50L50 42" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <h1>Organiza+</h1>
+          <p>Gerenciador de tarefas do dia a dia e da escola</p>
+        </div>
+      </div>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="tarefas.html">Tarefas</a>
+        <a href="calendario.html">Calendário</a>
+        <a href="concluidas.html">Concluídas</a>
+        <a href="sobre.html">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="bloco">
+      <div class="calendario-topo">
+        <button type="button" id="mes-anterior">Mês anterior</button>
+        <h2 id="mes-atual" class="mes-atual">Mês</h2>
+        <button type="button" id="proximo-mes">Próximo mês</button>
+      </div>
+
+      <div class="campo">
+        <label for="data-calendario">Ou escolha uma data</label>
+        <input type="date" id="data-calendario" name="data-calendario">
+      </div>
+
+      <div id="grade-calendario" class="grade-calendario"></div>
+    </section>
+
+    <section class="coluna">
+      <h3>Tarefas do dia escolhido</h3>
+      <ul id="lista-calendario"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>2026 — Organiza+ | Sidinei Nascimento de Oliveira, Luis Gustavo e Pietro</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
